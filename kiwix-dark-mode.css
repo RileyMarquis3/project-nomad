@@ -1,0 +1,128 @@
+/* ==========================================================================
+   1. GLOBAL PAGE & KIWIX LIBRARY CATALOG
+   ========================================================================== */
+:root {
+  color-scheme: dark !important;
+}
+
+html, body,
+#kiwix-main, .kiwix, #content, .mw-body, .mw-page-container,
+.mw-workspace-container, .mw-content-container, #bodyContent {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+  border-color: #2c2c2c !important;
+}
+
+/* Kiwix Top Toolbar & Search Bar */
+#kiwixtoolbar, .kiwix-toolbar, header, nav,
+input[type="text"], input[type="search"], select {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #333333 !important;
+}
+
+/* Kiwix Library Book Cards */
+.book, .book__list, .kiwix-book {
+  background-color: #1a1a1a !important;
+  border: 1px solid #2e2e2e !important;
+  color: #e0e0e0 !important;
+}
+
+/* ==========================================================================
+   2. TYPOGRAPHY & LINKS
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6,
+.mw-headline, .firstHeading {
+  color: #ffffff !important;
+  border-bottom-color: #333333 !important;
+}
+
+p, li, dd, dt, span, div, blockquote {
+  color: inherit;
+}
+
+a, a:link {
+  color: #8ab4f8 !important;
+}
+
+a:visited {
+  color: #c58af9 !important;
+}
+
+a:hover {
+  color: #aecbfa !important;
+}
+
+/* ==========================================================================
+   3. WIKIPEDIA INFOBOXES, NAVBOXES & CALLOUTS
+   ========================================================================== */
+table, tr, th, td,
+.infobox, .infobox th, .infobox td,
+.wikitable, .wikitable th, .wikitable td,
+.navbox, .navbox-title, .navbox-group, .navbox-list, .navbox-even, .navbox-odd,
+.vertical-navbox, .metadata, .ambox, .mbox-small, .tmbox, .ombox, .cmbox,
+.toc, #toc, .catlinks, .thumbinner, .quotebox, .hatnote, .dablink {
+  background-color: #1b1b1b !important;
+  color: #e0e0e0 !important;
+  border-color: #333333 !important;
+}
+
+/* Table & Infobox Headers */
+th, .wikitable > tr > th, .wikitable > * > tr > th,
+.infobox-header, .infobox-above, .navbox-title {
+  background-color: #252525 !important;
+  color: #ffffff !important;
+}
+
+/* Striped Table Rows */
+.wikitable tr:nth-child(even) td {
+  background-color: #161616 !important;
+}
+
+/* Override Hardcoded Light Inline Backgrounds on ZIM Templates */
+[style*="background:#f"], [style*="background: #f"],
+[style*="background:#e"], [style*="background: #e"],
+[style*="background:#d"], [style*="background: #d"],
+[style*="background:#c"], [style*="background: #c"],
+[style*="background:white"], [style*="background: white"],
+[style*="background-color:#f"], [style*="background-color: #f"],
+[style*="background-color:#e"], [style*="background-color: #e"],
+[style*="background-color:#d"], [style*="background-color: #d"],
+[style*="background-color:white"], [style*="background-color: white"],
+[bgcolor] {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+}
+
+/* ==========================================================================
+   4. CODE BLOCKS & STACK EXCHANGE / TECH ZIMS
+   ========================================================================== */
+pre, code, tt, kbd, samp,
+.mw-highlight, .mw-code, div.mw-highlight pre {
+  background-color: #1a1c20 !important;
+  color: #d4d4d4 !important;
+  border: 1px solid #2d3139 !important;
+}
+
+/* ==========================================================================
+   5. IMAGES, ICONS & MATH FORMULAS (SVGs)
+   ========================================================================== */
+/* Dim bright photos slightly so they don't glare */
+img {
+  filter: brightness(0.88) contrast(1.05);
+}
+
+/* Invert black-on-transparent math formulas, chemical diagrams, & UI icons */
+img.mwe-math-fallback-image-inline,
+img.mwe-math-fallback-image-display,
+.mwe-math-element img,
+img[src*=".svg"],
+svg.icon {
+  filter: invert(0.88) hue-rotate(180deg) !important;
+}
+
+/* Keep transparent PNG thumbnails readable on dark backgrounds */
+.thumbimage, .infobox img {
+  background-color: #242424;
+  border-color: #333333 !important;
+}
